@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+   <h1> 
+    Finance Tracker <marquee behavior="alternate" direction="up" scrollamount="3" style="display: inline-block; width: 40px; height: 35px;">👋💰</marquee>
+</h1>
+
+    
+<!-- Progress Box: Displays monthly financial overview, including income, spending, and balance -->
+    <div class="finance-overview">
+        <h3>Your Progress (Monthly)</h3>
+        <p>Income: ₹<span id="income">0</span></p>
+        <p> My  spending&#128557: ₹<span id="spending">0</span></p>
+        <p>Balance: ₹<span id="balance">0</span></p>
+    </div>
+    
+    <!-- Income Section -->
+    <div class="section">
+        <h3>Income</h3>
+        <select id="incomePeriod">
+            <option value="yearly">Per Year</option>
+            <option value="monthly">Per Month</option>
+            <option value="weekly">per week</option>
+        </select>
+        <input type="number" id="monthlyIncome" placeholder="Enter income">
+        <button onclick="setIncome()">Set Income</button>
+    </div>
+    
+    <!-- Expense Section -->
+    <div class="section">
+        <h3>Expenses <marquee behavior="alternate" direction="up" scrollamount="3" style="display: inline-block; width: 50px; height: 25px;">🤑💰</marquee></h3>
+        <input type="text" id="desc" placeholder=" What did you spent on?">
+        <input type="number" id="amount" placeholder="Enter amount">
+        <input type="date" id="expenseDate" placeholder=" date?">
+        <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <!-- savings section--->
+    <div class="section">
+        <h3>Savings</h3>
+        <p>Remaining Savings: ₹<span id="savings">0</span></p>
+    </div>
+
+   <!-- Transaction History Section -->
+<h3>Transaction History</h3>
+<ul id="transactions">
+    <!-- Transactions will dynamically populate here -->
+</ul>
+    
+    <script src="script.js"></script>
+
+    <footer>
+        <p>
+            <h6>
+                 made with &#128140 and care by jagruti C.
+            </h6></p>
+    </footer>
+    </body>
+</body>
+</html>

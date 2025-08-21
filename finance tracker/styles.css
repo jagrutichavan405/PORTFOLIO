@@ -1,0 +1,91 @@
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #428fdd69;
+}
+@font-face {
+    font-family: 'TheSeasons';
+    src: url('the seasons.otf') format('opentype');
+}
+
+h1 {
+    color: #e61893;
+    font-family: 'TheSeasons', sans-serif;
+}
+
+h2, h3 {
+    color: #32841ff8;
+    text-decoration:underline;
+}
+
+input, button {
+    margin: 5px;
+    padding: 10px;
+    width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #e61893;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d430b3;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 8px;
+    background: #fff;
+    margin: 5px 0;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+
+h2{
+    text-decoration: darkblue;
+    text-decoration: underline;
+}
+footer{
+    text-align:left;
+  margin-top: 70px;
+  text-decoration:underline ;  
+}
+
+@keyframes zigzag {
+    0% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(10px, -10px);
+    }
+    50% {
+        transform: translate(20px, 0);
+    }
+    75% {
+        transform: translate(10px, 10px);
+    }
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+.money-emoji {
+    display: inline-block;
+    font-size: 24px;
+    animation: zigzag 2s infinite ease-in-out;
+}
